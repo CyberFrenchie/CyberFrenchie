@@ -58,7 +58,6 @@ focus on evidence-led analysis and actionable defensive context.
 | Report | Focus | Published |
 | --- | --- | --- |
 | [AiLock Ransomware — England Hockey](https://cyberfrenchie.github.io/THREAT-INTELLIGENCE-REPORTS/threat-intelligence/2026/03/15/ailock-ransomware-england-hockey.html) | Ransomware and double extortion | March 2026 |
-| [Premium VPN Android — Confirmed Spyware](https://cyberfrenchie.github.io/THREAT-INTELLIGENCE-REPORTS/threat-intelligence/2026/02/22/premium-vpn-spyware-android.html) | Android spyware and mobile analysis | February 2026 |
 | [Remcos RAT C2 Infrastructure](https://cyberfrenchie.github.io/THREAT-INTELLIGENCE-REPORTS/threat-intelligence/2025/03/05/45.74.46.39.html) | RAT infrastructure and IOC analysis | March 2025 |
 | [GHOST RAT C2 Infrastructure](https://cyberfrenchie.github.io/THREAT-INTELLIGENCE-REPORTS/threat-intelligence/2025/03/05/122.199.149.129.html) | RAT infrastructure and IOC analysis | March 2025 |
 
